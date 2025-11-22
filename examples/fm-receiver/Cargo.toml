@@ -8,6 +8,9 @@ edition = "2021"
 [dependencies]
 anyhow = "1.0"
 clap = { version = "4", features = ["derive"] }
-futuresdr = { path = "../..", features=["soapy", "audio"] } # "rtlsdr", "bladerf",
+futuresdr = { path = "../..", features = [
+    "seify",
+    "audio",
+] } # "rtlsdr", "bladerf",
 # futuresdr = { path = "../..", features=["rtlsdr", "audio"] }
 # futuresdr = { version = "0.0.38", features=["soapy", "audio"] }
